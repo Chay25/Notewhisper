@@ -1,0 +1,21 @@
+The Story of Space Exploration
+
+Humanity's journey into space began with the launch of Sputnik 1 by the Soviet Union on October 4, 1957. This small, 184-pound satellite circled the Earth every 96 minutes, broadcasting a simple beeping signal that could be picked up by radio receivers around the world. Sputnik shocked the United States and triggered the Space Race, a Cold War competition that would shape technology for decades.
+
+The first human in space was Yuri Gagarin, a Soviet cosmonaut, on April 12, 1961. His Vostok 1 spacecraft made a single orbit of Earth in 108 minutes. The achievement stunned the world. Just three weeks later, American astronaut Alan Shepard made a 15-minute suborbital flight, and President John F. Kennedy famously committed the United States to landing a man on the Moon before the end of the decade.
+
+The Apollo program became the largest peacetime engineering project in history. NASA's budget peaked at over 4% of the federal budget in 1966 (compared to about 0.5% today). On July 20, 1969, Neil Armstrong and Buzz Aldrin became the first humans to walk on the Moon, with Michael Collins orbiting overhead in the command module. Six Apollo missions ultimately landed twelve astronauts on the lunar surface between 1969 and 1972.
+
+After Apollo, both nations focused on space stations. The Soviet Salyut program (1971) and American Skylab (1973) tested long-duration spaceflight. The Space Shuttle, first launched in 1981, made spaceflight more routine, though two shuttles were tragically lost — Challenger in 1986 and Columbia in 2003.
+
+The International Space Station has been continuously occupied since November 2000. A collaboration between NASA, Roscosmos, ESA, JAXA, and CSA, the ISS represents the largest peacetime international engineering project ever attempted. It orbits at about 408 kilometers altitude and travels at 28,000 kilometers per hour, completing an orbit every 90 minutes.
+
+Robotic exploration has been even more transformative. The Voyager probes, launched in 1977, have flown past all four outer planets and are now in interstellar space — Voyager 1 crossed the heliopause in 2012. Mars rovers including Spirit, Opportunity, Curiosity, and Perseverance have explored the Martian surface, finding evidence of ancient water and complex chemistry. The Cassini spacecraft spent 13 years studying Saturn before its planned plunge into the planet's atmosphere in 2017.
+
+The Hubble Space Telescope, launched in 1990, revolutionized astronomy by capturing images free from atmospheric distortion. Its successor, the James Webb Space Telescope, launched on Christmas Day 2021 and began returning groundbreaking infrared images in 2022. Webb can see galaxies that formed just a few hundred million years after the Big Bang.
+
+The 2020s have ushered in a new commercial space era. SpaceX, founded by Elon Musk in 2002, pioneered reusable rockets — its Falcon 9 boosters routinely land back on Earth and fly again. SpaceX's Starship, the largest rocket ever built, aims to enable Mars colonization. Other private companies like Blue Origin, Rocket Lab, and many international startups are also driving down launch costs.
+
+Looking ahead, NASA's Artemis program plans to return humans to the Moon and establish a sustainable presence there. Beyond the Moon, Mars remains the holy grail of crewed exploration, though many challenges — radiation exposure, life support, and the sheer distance — remain unsolved. The James Webb telescope continues to peer toward the dawn of the universe, while missions like Europa Clipper will search for signs of life beneath the icy moons of Jupiter and Saturn.
+
+After more than six decades, space exploration continues to inspire humanity. Each new mission reminds us how vast the universe is, how small our planet is, and how much remains to be discovered.

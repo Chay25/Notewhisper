@@ -1,0 +1,19 @@
+A Brief History of Artificial Intelligence
+
+The field of artificial intelligence began in earnest at the Dartmouth Workshop of 1956, where researchers John McCarthy, Marvin Minsky, Claude Shannon, and Nathaniel Rochester gathered to discuss whether machines could be made to think. McCarthy coined the term "artificial intelligence" for this workshop, hoping to attract talent from diverse fields.
+
+Early AI research focused on symbolic reasoning. Programs like the Logic Theorist (1956) and General Problem Solver (1957) by Allen Newell and Herbert Simon could prove mathematical theorems and solve puzzles using rule-based logic. The optimism of this era was enormous — Simon famously predicted in 1965 that "machines will be capable, within twenty years, of doing any work a man can do."
+
+The 1970s brought the first "AI winter." Funding dried up as researchers failed to deliver on their bold promises. The limitations of symbolic AI became clear: real-world problems involve enormous amounts of uncertainty and common-sense knowledge that's hard to encode as rules.
+
+Expert systems revived the field in the 1980s. Programs like MYCIN diagnosed bacterial infections, and XCON configured computer systems for Digital Equipment Corporation. By 1985, the AI industry was worth over a billion dollars. But expert systems were brittle — they couldn't handle situations outside their narrow domain.
+
+A second AI winter arrived in the late 1980s. The Lisp machine market collapsed, and many AI startups folded. Researchers shifted toward statistical methods and machine learning, which would prove more robust than hand-crafted rules.
+
+The 1990s and 2000s saw machine learning mature. Algorithms like support vector machines, decision trees, and neural networks proved effective on real-world data. IBM's Deep Blue beat chess champion Garry Kasparov in 1997. Google's PageRank algorithm transformed web search. Spam filters, recommendation systems, and credit scoring all began using ML techniques.
+
+The deep learning revolution started around 2012, when a neural network called AlexNet won the ImageNet competition by a wide margin. Suddenly, neural networks with many layers could outperform humans on image recognition tasks. The success was driven by three factors: more data (the internet), more compute (GPUs), and algorithmic improvements like dropout and batch normalization.
+
+Transformer architectures, introduced in 2017 with the paper "Attention Is All You Need," changed natural language processing forever. By 2020, models like GPT-3 could write essays, translate languages, and answer complex questions. The release of ChatGPT in November 2022 brought AI to mainstream awareness — it gained 100 million users in just two months, the fastest-growing consumer product in history.
+
+Today, large language models are increasingly multimodal, handling text, images, audio, and video. The pace of progress remains rapid, with new capabilities emerging every few months. Whether we're entering a new golden age of AI or a third AI winter remains an open question — but the impact of AI on society is now undeniable.
